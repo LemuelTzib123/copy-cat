@@ -1,0 +1,190 @@
+/* body{font-family: Arial, Helvetica, sans-serif;
+background-color: rgb(255, 255, 255);}
+
+.Intro {
+    word-wrap: break-word;
+    text-align: inherit;
+    font-size: 200px;
+    font-weight: bolder;
+    font-size: xxx-large;
+}
+ */
+
+/* Page shell (applied to <body class="x-page">) */
+.x-page {
+margin: 0;
+font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+background: #ffffff;
+color: #0f1419;
+}
+
+/* Grid layout */
+.layout {
+display: grid;
+grid-template-columns: 1fr;
+min-height: 100svh;
+}
+
+/* Left brand panel */
+.brand-panel {
+display: grid;
+place-items: center;
+padding: 24px;
+}
+
+.brand-panel__logo {
+max-width: 520px;
+width: 70%;
+height: auto;
+}
+
+/* Right panel */
+.auth-panel {
+display: grid;
+align-content: start;
+gap: 24px;
+padding: 24px clamp(20px, 5vw, 48px);
+max-width: 680px;
+margin-inline: auto;
+}
+
+.auth-panel__headline {
+font-size: clamp(44px, 6vw, 96px);
+line-height: 1.05;
+letter-spacing: -0.02em;
+margin: 0;
+font-weight: 800;
+}
+
+.auth-panel__subhead {
+font-size: clamp(22px, 2.8vw, 40px);
+margin: 0;
+font-weight: 800;
+}
+
+.auth-actions {
+display: grid;
+gap: 12px;
+max-width: 480px;
+}
+
+/* Buttons */
+.btn {
+--ring: 0 0 0 0 rgba(29, 155, 240, 0.35);
+position: relative;
+display: inline-flex;
+align-items: center;
+justify-content: center;
+gap: 10px;
+width: 100%;
+font-size: 15px;
+font-weight: 700;
+cursor: pointer;
+border: 1px solid #cfd9de;
+background: #fff;
+padding: 14px 16px;
+transition: transform 0.02s ease-in-out, box-shadow 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+outline: none;
+box-shadow: var(--ring);
+}
+
+.btn--pill { border-radius: 9999px; }
+
+.btn--light:hover { background: #f7f9f9; }
+
+.btn--primary {
+background: #0f1419;
+color: #fff;
+border-color: #0f1419;
+}
+.btn--primary:hover { filter: brightness(1.08); }
+
+.btn--provider { background: #fff; }
+
+.btn--grok .btn__icon { font-size: 16px; }
+
+.google__icon { font-size: 18px; line-height: 1; }
+.fab fa__label { line-height: 1; }
+
+/* Divider */
+.divider {
+display: grid;
+place-items: center;
+color: #536471;
+font-size: 13px;
+user-select: none;
+}
+
+/* Legal text */
+.legal {
+color: #536471;
+font-size: 12px;
+line-height: 1.3;
+margin: 0;
+}
+
+.link { color: #1d9bf0; text-decoration: none; }
+.link:hover { text-decoration: underline; }
+
+/* Sign-in block */
+.signin-block {
+display: grid;
+gap: 12px;
+max-width: 480px;
+margin-top: 12px;
+}
+
+.signin-block__title {
+margin: 0 0 4px 0;
+font-size: 17px;
+font-weight: 700;
+}
+
+/* Footer links */
+.footer-links {
+display: flex;
+flex-wrap: wrap;
+gap: 8px;
+margin-top: 28px;
+color: #536471;
+font-size: 12px;
+}
+
+.footer-links__item {
+color: inherit;
+text-decoration: none;
+}
+.footer-links__item:hover { text-decoration: underline; }
+
+.footer-links__sep { opacity: 0.3; }
+.footer-links__copyright { white-space: nowrap; }
+
+/* Desktop / wide screens */
+@media (min-width: 1000px) {
+.layout {
+grid-template-columns: 1.2fr 1fr;
+align-items: center;
+}
+
+.brand-panel {
+min-height: 100svh;
+padding: 0;
+background: #fff;
+}
+
+.brand-panel__logo {
+width: min(720px, 70%);
+}
+
+.auth-panel {
+gap: 28px;
+padding: 32px 48px;
+justify-self: start;
+}
+}
+
+/* Tablet */
+@media (min-width: 700px) and (max-width: 999px) {
+.brand-panel__logo { width: 45%; max-width: 420px; }
+}
+
